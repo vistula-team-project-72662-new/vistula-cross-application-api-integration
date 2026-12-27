@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple task list for creating, editing, and completing tasks.">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Your personal to-do list</p>
+        <h1>Task Manager</h1>
+        <a class="text-link" href="statistics.html">Statistics</a>
+        <p class="student-line">Student ID: <span id="student-id">STUDENT_ID</span></p>
+      </div>
+    </header>
+
+    <section class="panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">New task</h2>
+      <form id="task-form">
+        <label for="task-title">Title</label>
+        <input id="task-title" name="title" type="text" maxlength="200" placeholder="For example, practice Git" required>
+
+        <label for="task-description">Description</label>
+        <textarea id="task-description" name="description" rows="3" maxlength="2000" placeholder="Additional details (optional)"></textarea>
+
+        <label for="task-category">Category</label>
+        <select id="task-category" name="category_id" required></select>
+
+        <div class="form-actions">
+          <button id="task-submit" class="button button-primary" type="submit">Add task</button>
+          <button id="task-cancel" class="button button-secondary" type="button" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel category-panel" aria-labelledby="category-heading">
+      <h2 id="category-heading">Categories</h2>
+      <form id="category-form" class="category-form">
+        <label for="category-name">New category</label>
+        <div class="inline-form">
+          <input id="category-name" name="name" type="text" maxlength="100" placeholder="For example, University" required>
+          <button id="category-submit" class="button button-primary" type="submit">Add category</button>
+        </div>
+      </form>
+      <p class="category-list-label">Available categories</p>
+      <ul id="category-list" class="category-list"></ul>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="section-heading">
+        <h2 id="tasks-heading">Tasks</h2>
+        <span id="task-count" class="task-count">0</span>
+      </div>
+      <div class="filters" aria-label="Task filters">
+        <div class="filter-field">
+          <label for="category-filter">Category</label>
+          <select id="category-filter">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="status-filter">Status</label>
+          <select id="status-filter">
+            <option value="all">All tasks</option>
+            <option value="incomplete">Incomplete</option>
+            <option value="complete">Complete</option>
+          </select>
+        </div>
+      </div>
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+      <div id="task-list" class="task-list" aria-live="polite"></div>
+    </section>
+
+    <footer class="page-footer">Task categories and tasks are stored in the connected Supabase project.</footer>
+  </main>
+</body>
+</html>
+
