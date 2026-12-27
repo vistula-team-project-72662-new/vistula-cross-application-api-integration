@@ -26,6 +26,7 @@ A plain HTML, CSS, and JavaScript task manager with task categories, status upda
 ## Please note!!
 
 Please note that Supabase DB will be suspended by Provider if there is no activity in application for 1 week! So if Supabase DB is suspended the application will not work correctly.
+On 27.12.2026 date application was working correctly as proved on screenshots
 
 ## Run locally
 
