@@ -5,8 +5,7 @@ A plain HTML, CSS, and JavaScript task manager with task categories, status upda
 ## Student and application
 
 - **Student ID:** 72662
-- **Deployed application:** [Task Manager on GitHub Pages](https://vistula-team-project-72662-new.github.io/vistula-task-manager-extended/)
-- **Statistics page:** [Task Statistics](https://vistula-team-project-72662-new.github.io/vistula-task-manager-extended/statistics.html)
+- **Deployed application:** [Task Manager on GitHub Pages](https://vistula-team-project-72662-new.github.io/vistula-cross-application-api-integration/)
 - **Repository:** [vistula-task-manager-extended](https://github.com/vistula-team-project-72662-new/vistula-task-manager-extended)
 
 ## Run locally

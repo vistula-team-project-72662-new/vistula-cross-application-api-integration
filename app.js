@@ -130,7 +130,11 @@
   }
 
   function currentTaskQuery() {
-    const query = new URLSearchParams({ select: "*,categories(name)", order: "id.asc" });
+    const categoriesTable = tableName("categories");
+    if (!/^[A-Za-z_][A-Za-z0-9_]*$/.test(categoriesTable)) {
+      throw new Error("Invalid categoryTableName in config.json.");
+    }
+    const query = new URLSearchParams({ select: `*,categories:${categoriesTable}(name)`, order: "id.asc" });
     if (elements.categoryFilter.value !== "all") query.set("category_id", `eq.${elements.categoryFilter.value}`);
     if (elements.statusFilter.value === "complete") query.set("completed", "eq.true");
     if (elements.statusFilter.value === "incomplete") query.set("completed", "eq.false");
