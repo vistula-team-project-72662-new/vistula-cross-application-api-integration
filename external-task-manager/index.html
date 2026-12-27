@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>External Task Manager</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="integration.css">
+  <script type="module" src="integration.js"></script>
+</head>
+<body class="external-page">
+  <main id="integration-content">
+    <div class="integration-toolbar">
+      <button id="connect" class="button button-primary" type="button">Connect</button>
+      <button id="refresh" class="button button-secondary" type="button" disabled>Refresh</button>
+    </div>
+    <p id="integration-status" class="status-message" role="status" aria-live="polite">Connecting…</p>
+    <fieldset id="manager-controls" disabled hidden>
+      <legend>Manage external data</legend>
+      <section>
+        <h3 id="category-heading">Categories</h3>
+        <form id="external-category-form">
+          <label for="external-category-name" id="category-label">New category</label>
+          <input id="external-category-name" maxlength="100" required>
+          <div class="form-actions">
+            <button id="category-save" class="button button-primary" type="submit">Add category</button>
+            <button id="category-cancel" class="button button-secondary" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+        <ul id="external-categories" class="external-list"></ul>
+      </section>
+      <section>
+        <h3 id="task-heading">Tasks</h3>
+        <form id="external-task-form">
+          <label for="external-title">Title</label>
+          <input id="external-title" maxlength="200" required>
+          <label for="external-description">Description</label>
+          <textarea id="external-description" maxlength="2000" rows="2"></textarea>
+          <label for="external-category">Category</label>
+          <select id="external-category" required></select>
+          <div class="form-actions">
+            <button id="task-save" class="button button-primary" type="submit">Add task</button>
+            <button id="task-cancel" class="button button-secondary" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+        <div class="filters">
+          <div class="filter-field">
+            <label for="external-filter-category">Filter by category</label>
+            <select id="external-filter-category"></select>
+          </div>
+          <div class="filter-field">
+            <label for="external-filter-status">Filter by status</label>
+            <select id="external-filter-status">
+              <option value="">All tasks</option>
+              <option value="false">Incomplete</option>
+              <option value="true">Complete</option>
+            </select>
+          </div>
+        </div>
+        <ul id="external-tasks" class="external-list"></ul>
+      </section>
+    </fieldset>
+  </main>
+</body>
+</html>

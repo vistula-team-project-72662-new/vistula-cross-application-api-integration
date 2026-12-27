@@ -9,7 +9,8 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <main class="page">
+  <main class="page workspace-layout">
+    <div class="main-manager">
     <header class="page-header">
       <div>
         <p class="eyebrow">Your personal to-do list</p>
@@ -77,7 +78,25 @@
     </section>
 
     <footer class="page-footer">Task categories and tasks are stored in the connected Supabase project.</footer>
+    </div>
+
+    <div id="sidebar-resizer" class="sidebar-resizer" role="separator" tabindex="0"
+      aria-label="Resize external manager panel" aria-orientation="vertical" aria-controls="external-panel"
+      aria-valuemin="300" aria-valuemax="640" aria-valuenow="420"></div>
+    <aside id="external-panel" class="panel integration-panel" aria-labelledby="integration-heading">
+      <div class="sidebar-header">
+        <h2 id="integration-heading">External Task Manager</h2>
+        <div class="sidebar-zoom" aria-label="External manager zoom">
+          <button id="zoom-out" class="button button-secondary button-small" type="button" aria-label="Zoom out">−</button>
+          <button id="zoom-reset" class="button button-secondary button-small" type="button" title="Reset zoom">100%</button>
+          <button id="zoom-in" class="button button-secondary button-small" type="button" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+      <p class="integration-description">Manage external tasks and categories in this panel.</p>
+      <iframe id="external-manager" class="integration-frame" src="external-task-manager/index.html" title="External Task Manager"></iframe>
+    </aside>
   </main>
+  <script src="sidebar.js" defer></script>
 </body>
 </html>
 

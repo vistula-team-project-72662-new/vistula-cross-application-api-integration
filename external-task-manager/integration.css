@@ -1,0 +1,14 @@
+.external-page { min-width: 0; background: transparent; }
+#integration-content { padding: 2px 2px 10px; }
+.integration-toolbar, .external-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#manager-controls { min-width: 0; margin: 0; padding: 0; border: 0; }
+#manager-controls legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#manager-controls section { margin-top: 20px; padding-top: 16px; border-top: 1px solid #dce2e8; }
+#manager-controls h3 { margin: 0 0 12px; font-size: 17px; }
+.external-list { display: grid; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.external-list li { padding: 12px; border: 1px solid #dce2e8; border-radius: 6px; overflow-wrap: anywhere; }
+.external-actions { margin-top: 8px; }
+.external-task-line { display: flex; align-items: flex-start; gap: 9px; }
+.external-task-line input { flex: 0 0 auto; width: 18px; height: 18px; margin: 2px 0 0; }
+.external-task-details { margin: 6px 0 0; color: #596777; font-size: 13px; white-space: pre-wrap; }
+[hidden] { display: none !important; }

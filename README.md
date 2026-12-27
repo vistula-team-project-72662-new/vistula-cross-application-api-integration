@@ -1,5 +1,18 @@
 # Task Manager
 
+## External Task Manager integration
+
+The home page includes an embedded manager for the API from
+[vistula-task-manager-extended](https://github.com/vistula-team-project-72662-new/vistula-task-manager-extended). It connects automatically and supports creating, editing, deleting and filtering tasks, changing completion status, and creating, editing and deleting categories. Categories referenced by tasks cannot be deleted.
+
+On screens wider than 740 pixels, the external manager appears in a separately scrolling right sidebar. Drag the divider to resize it, or focus the divider and use the arrow keys. The `−` and `+` buttons change only the external manager's zoom. Select the percentage to reset it to 100%. Width and zoom are saved in the browser. On smaller screens the panel appears below the main manager.
+
+The integration lives in `external-task-manager/`. Its `api-worker.js`, `api-register.js` and `task-api.js` come from the linked repository. Its `config.json` points to the external manager's `tasks` and `categories` tables. The main app keeps its own configuration and tables. The embedded page runs inside the worker's scope, including on GitHub Pages under a repository subdirectory.
+
+Run locally with Node.js 20 or newer using `node scripts/dev-server.mjs`, then open `http://localhost:8765/`. GitHub Pages must serve the entire `external-task-manager/` directory. Service Workers require HTTPS or localhost. Use only a publishable or anonymous key in the external configuration. The demo API uses anonymous access, so its data should be non-sensitive.
+
+Run the API tests with `node --test tests/task-api.test.mjs`.
+
 A plain HTML, CSS, and JavaScript task manager with task categories, status updates, and category and completion filters.
 
 ## Student and application
