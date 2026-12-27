@@ -19,7 +19,13 @@ A plain HTML, CSS, and JavaScript task manager with task categories, status upda
 
 - **Student ID:** 72662
 - **Deployed application:** [Task Manager on GitHub Pages](https://vistula-team-project-72662-new.github.io/vistula-cross-application-api-integration/)
-- **Repository:** [vistula-task-manager-extended](https://github.com/vistula-team-project-72662-new/vistula-task-manager-extended)
+- **Repository:** [vistula-cross-application-api-integration](https://github.com/vistula-team-project-72662-new/vistula-cross-application-api-integration)
+- **External API cross integration:** [vistula-task-manager-extended](https://github.com/vistula-team-project-72662-new/vistula-task-manager-extended)
+
+
+## Please note!!
+
+Please note that Supabase DB will be suspended by Provider if there is no activity in application for 1 week! So if Supabase DB is suspended the application will not work correctly.
 
 ## Run locally
 
